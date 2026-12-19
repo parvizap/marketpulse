@@ -1,0 +1,11 @@
+[package]
+name = "marketpulse-core"
+version = "0.1.0"
+edition = "2021"
+description = "Pure domain logic, indicators, sentiment engine and session math for MarketPulse"
+
+[dependencies]
+chrono = { version = "0.4", features = ["serde"] }
+chrono-tz = "0.10"
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
